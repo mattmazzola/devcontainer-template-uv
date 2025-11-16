@@ -6,12 +6,12 @@
     ],
     "settings": {
         "dotenv.enableAutocloaking": false,
-        "editor.codeActionsOnSave": {
-            "source.fixAll": "explicit",
-            "source.organizeImports": "explicit"
-        },
-        "git.autorefresh": true,
         "terminal.integrated.cwd": "${workspaceFolder}",
+        "files.watcherExclude": {
+            "**/.git/objects/**": true,
+            "**/.git/subtree-cache/**": true,
+            "**/.hg/store/**": true
+        }
     },
     "extensions": {
         "recommendations": [

@@ -7,12 +7,15 @@
         "ghcr.io/devcontainers/features/common-utils": {
             "configureZshAsDefaultShell": true
         },
+        "ghcr.io/devcontainers/features/azure-cli:1": {
+            "installBicep": true,
+        },
+        "ghcr.io/azure/azure-dev/azd:0": {},
         "ghcr.io/devcontainers/features/github-cli": {},
-        "ghcr.io/va-h/devcontainers-features/uv": {}
+        "ghcr.io/va-h/devcontainers-features/uv": {},
+        "ghcr.io/eitsupi/devcontainer-features/jq-likes": {},
+        "ghcr.io/devcontainers/features/docker-in-docker": {}
     },
-    "onCreateCommand": "bash ./.devcontainer/onCreateCommand.sh",
-    "postCreateCommand": "bash ./.devcontainer/postCreateCommand.sh",
-    "postStartCommand": "bash ./.devcontainer/postStartCommand.sh",
     "customizations": {
         "vscode": {
             "settings": {
@@ -45,13 +48,10 @@
     "hostRequirements": {
         "gpu": "optional"
     },
+    "onCreateCommand": "bash ./.devcontainer/onCreateCommand.sh",
+    "postCreateCommand": "bash ./.devcontainer/postCreateCommand.sh",
+    "postStartCommand": "bash ./.devcontainer/postStartCommand.sh",
     "runArgs": [
-        // "--gpus",
-        // "all",
-        "--ipc",
-        "host",
-        "--ulimit",
-        "memlock=-1",
         "--env-file",
         ".devcontainer/devcontainer.env"
     ]
